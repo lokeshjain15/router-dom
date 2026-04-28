@@ -1,0 +1,21 @@
+/* body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #9333ea);
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 50px;
+  font-size: 40px;
+} */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #9333ea);
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
